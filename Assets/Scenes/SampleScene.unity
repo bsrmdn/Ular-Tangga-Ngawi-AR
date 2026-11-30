@@ -307,6 +307,198 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 72989974}
   m_CullTransparentMesh: 1
+--- !u!1 &125507790
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 125507791}
+  - component: {fileID: 125507793}
+  - component: {fileID: 125507792}
+  m_Layer: 0
+  m_Name: GameSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &125507791
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125507790}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 585080625}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &125507792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125507790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5acc5ddb2a5629eabac682800adc2876, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARNgawi.Core.GameManager
+  boardManager: {fileID: 1512743460}
+  boardConfig: {fileID: 11400000, guid: 454fdf6080aa7f9bfb48c241b30dadf2, type: 2}
+  quizManager: {fileID: 125507793}
+  pawnPrefab: {fileID: 0}
+  useExternalDiceRoller: 0
+  startTile: 1
+  botRollDelay: 0.8
+  botQuizThinkDelay: 1
+  botQuizAccuracy: 0.6
+  autoSaveEachTurn: 1
+  defaultPawnColors:
+  - {r: 0.92, g: 0.24, b: 0.24, a: 1}
+  - {r: 0.18, g: 0.52, b: 0.95, a: 1}
+  - {r: 0.18, g: 0.76, b: 0.36, a: 1}
+  - {r: 0.96, g: 0.78, b: 0.14, a: 1}
+--- !u!114 &125507793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125507790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7f9ccb0106f6b85198073342a099b8d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARNgawi.Core.QuizManager
+  questions:
+  - id: ngawi_julukan
+    questionText: Apa julukan resmi Kabupaten Ngawi di Provinsi Jawa Timur?
+    options:
+    - Kota Ramah
+    - Kota Reog
+    - Kota Wali
+    - Kota Hujan
+    correctOptionIndex: 0
+    feedbackText: Ngawi dikenal dengan julukan Ngawi Ramah!
+  - id: ngawi_benteng
+    questionText: Benteng bersejarah peninggalan Belanda yang ikonik di Ngawi bernama...
+    options:
+    - Benteng Vredeburg
+    - Benteng Pendem (Van den Bosch)
+    - Benteng Marlborough
+    - Benteng Belgica
+    correctOptionIndex: 1
+    feedbackText: Benteng Pendem / Fort Van den Bosch adalah ikon wisata sejarah
+      Ngawi.
+  - id: ngawi_trinil
+    questionText: Museum purbakala terkenal di Ngawi yang menyimpan fosil Pithecanthropus
+      erectus adalah...
+    options:
+    - Museum Sangiran
+    - Museum Brawidjaya
+    - Museum Trinil
+    - Museum Trowulan
+    correctOptionIndex: 2
+    feedbackText: Museum Trinil berada di Desa Kawu, Kecamatan Kedunggalar, Ngawi.
+  - id: ngawi_kuliner
+    questionText: Kuliner khas Ngawi berbahan irisan ketupat/lontong, tahu, taoge,
+      dan kuah kecap kacang disebut...
+    options:
+    - Rujak Cingur
+    - Tepo Tahu
+    - Rawon Setan
+    - Pecel Madiun
+    correctOptionIndex: 1
+    feedbackText: Tepo Tahu Ngawi juara bikin kenyang!
+  - id: ngawi_oleh
+    questionText: Oleh-oleh renyah paling legendaris dari sentra Prandon, Ngawi adalah...
+    options:
+    - Bapia Pathok
+    - Keripik Tempe Ngawi
+    - Lapis Surabaya
+    - Wingko Babat
+    correctOptionIndex: 1
+    feedbackText: Keripik Tempe Ngawi tipis, gurih, dan renyah.
+  - id: ngawi_gunung
+    questionText: Gunung berapi megah di perbatasan selatan Ngawi - Magetan - Karanganyar
+      adalah...
+    options:
+    - Gunung Bromo
+    - Gunung Semeru
+    - Gunung Lawu
+    - Gunung Kelud
+    correctOptionIndex: 2
+    feedbackText: Pemandangan Gunung Lawu sangat ikonik dari wilayah Ngawi.
+  - id: ngawi_sungai
+    questionText: Dua sungai besar yang bertemu (tempuran) di dekat Benteng Pendem
+      Ngawi adalah...
+    options:
+    - Brantas & Konto
+    - Bengawan Solo & Kali Madiun
+    - Citarum & Ciliwung
+    - Progo & Opak
+    correctOptionIndex: 1
+    feedbackText: Benteng Van den Bosch berdiri tepat di pertemuan Bengawan Solo
+      dan Kali Madiun.
+  - id: meme_tangga
+    questionText: Di papan Ngawi Edition, ekspresi meme di kotak 37 pas dapat tangga
+      panjang ke 85 adalah...
+    options:
+    - Aku Sedih
+    - Nak Ikot!
+    - Tewas Mengenaskan
+    - Mode Serius
+    correctOptionIndex: 1
+    feedbackText: 'Langsung naik ke 85: ''Nak Ikot!'''
+  - id: meme_ular
+    questionText: Kalau pionmu sudah di kotak 97 lalu kena kepala ular turun ke 78,
+      reaksi paling tepat adalah...
+    options:
+    - Hore!
+    - Alhamdulillah
+    - Aku Sedih
+    - Ayo Berangkat
+    correctOptionIndex: 2
+    feedbackText: Sabar wak, hampir finis malah meluncur ke 78!
+  - id: ngawi_tugu
+    questionText: Ikon tugu gading gajah raksasa yang berada di perempatan pusat
+      kota Ngawi dikenal sebagai...
+    options:
+    - Tugu Pahlawan
+    - Tugu Kartonyono
+    - Tugu Muda
+    - Tugu Jogja
+    correctOptionIndex: 1
+    feedbackText: Tugu Kartonyono Medot Janji jadi landmark favorit di Ngawi.
+  - id: ngawi_kebun
+    questionText: Perkebunan teh sejuk di kaki Gunung Lawu wilayah Kabupaten Ngawi
+      terletak di...
+    options:
+    - Jamusan / Kebun Teh Jamus
+    - Wonosari
+    - Rancabali
+    - Kemuning
+    correctOptionIndex: 0
+    feedbackText: Kebun Teh Jamus berada di Kecamatan Sine, Kabupaten Ngawi.
+  - id: meme_aturan
+    questionText: Jika posisi pionmu di kotak 98 lalu dadu keluar angka 5, ke kotak
+      berapa pion berakhir?
+    options:
+    - Menang di 100
+    - Diam di 98
+    - Mantul ke 97
+    - Mundur ke 93
+    correctOptionIndex: 2
+    feedbackText: 98 -> 99 -> 100 -> 99 -> 98 -> 97 (dan hati-hati kena ular 97!).
 --- !u!1 &145380978
 GameObject:
   m_ObjectHideFlags: 0
@@ -1781,6 +1973,39 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3135047612445593474, guid: 7cb8fbdf1642648388b0fc742b553264, type: 3}
   m_PrefabInstance: {fileID: 561766089}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &585080624
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 585080625}
+  m_Layer: 0
+  m_Name: Ngawi_Fase1_TestRig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &585080625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 585080624}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1512743461}
+  - {fileID: 125507791}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &591453628
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1793,6 +2018,10 @@ PrefabInstance:
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 769660191372048337, guid: 063cc896506b947c7b2c2ae3beb5868f, type: 3}
+      propertyPath: m_ActiveFontFeatures.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1579366325745436317, guid: 063cc896506b947c7b2c2ae3beb5868f, type: 3}
       propertyPath: m_Name
       value: GreetingCTA
@@ -1800,6 +2029,10 @@ PrefabInstance:
     - target: {fileID: 2941317804501384629, guid: 063cc896506b947c7b2c2ae3beb5868f, type: 3}
       propertyPath: m_Name
       value: Continue Button
+      objectReference: {fileID: 0}
+    - target: {fileID: 5779608150239002450, guid: 063cc896506b947c7b2c2ae3beb5868f, type: 3}
+      propertyPath: m_ActiveFontFeatures.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5865099264268480235, guid: 063cc896506b947c7b2c2ae3beb5868f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -3307,6 +3540,96 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 875343105}
   m_CullTransparentMesh: 1
+--- !u!1 &907450370
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 907450371}
+  - component: {fileID: 907450373}
+  - component: {fileID: 907450372}
+  m_Layer: 0
+  m_Name: BoardVisual_Quad
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &907450371
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 907450370}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.6, y: 0.3, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1512743461}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &907450372
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 907450370}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a6461e732dffe7e2ca571628ba827b5a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &907450373
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 907450370}
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &920969223
 GameObject:
   m_ObjectHideFlags: 0
@@ -4072,14 +4395,14 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1075000274}
   m_Enabled: 1
-  serializedVersion: 11
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
+  m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 2
     m_Resolution: -1
@@ -4124,7 +4447,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -4156,17 +4479,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Version: 3
   m_UsePipelineSettings: 1
   m_AdditionalLightsShadowResolutionTier: 2
-  m_LightLayerMask: 1
-  m_RenderingLayers: 1
   m_CustomShadowLayers: 0
-  m_ShadowLayerMask: 1
-  m_ShadowRenderingLayers: 1
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1 &1082482174
 GameObject:
   m_ObjectHideFlags: 0
@@ -4555,6 +4884,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -4990,6 +5320,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -5098,6 +5429,7 @@ MonoBehaviour:
   m_RepeatRate: 0.1
   m_TrackedDeviceDragThresholdMultiplier: 2
   m_TrackedScrollDeltaMultiplier: 5
+  m_NonTrackedScrollDeltaMultiplier: 6
   m_BypassUIToolkitEvents: 1
   m_ActiveInputMode: 1
   m_EnableXRInput: 1
@@ -5924,6 +6256,66 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1478354563}
   m_CullTransparentMesh: 1
+--- !u!1 &1512743459
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1512743461}
+  - component: {fileID: 1512743460}
+  m_Layer: 0
+  m_Name: BoardRoot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1512743460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512743459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1521cf3775256c12b98dcd04bad382e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARNgawi.Core.BoardManager
+  boardConfig: {fileID: 11400000, guid: 454fdf6080aa7f9bfb48c241b30dadf2, type: 2}
+  boardRoot: {fileID: 1512743461}
+  surfaceAxis: 0
+  boardWidth: 0.6
+  boardHeight: 0.3
+  surfaceOffset: 0.002
+  paddingLeft: 0.125
+  paddingRight: 0.138
+  paddingTop: 0.061
+  paddingBottom: 0.067
+  showGizmos: 1
+  showGridLines: 1
+  showTileNumbers: 1
+  showLinks: 1
+  gizmoSphereScale: 0.16
+--- !u!4 &1512743461
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512743459}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 907450371}
+  m_Father: {fileID: 585080625}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1520419809
 GameObject:
   m_ObjectHideFlags: 0
@@ -6469,6 +6861,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -6682,6 +7075,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -7635,6 +8029,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -8331,3 +8726,4 @@ SceneRoots:
   - {fileID: 1323550134}
   - {fileID: 2099970469}
   - {fileID: 331264285}
+  - {fileID: 585080625}

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ad4c8b5f5eda94818df79edcd7942a4, type: 3}
+  m_Name: BoardConfig_Ngawi
+  m_EditorClassIdentifier: Assembly-CSharp::ARNgawi.Core.BoardConfig
+  ladders:
+  - fromTile: 4
+    toTile: 38
+    label: Tangga 1 (4 -> 38)
+  - fromTile: 9
+    toTile: 32
+    label: Tangga 2 (9 -> 32)
+  - fromTile: 37
+    toTile: 85
+    label: Tangga 3 (37 -> 85)
+  - fromTile: 59
+    toTile: 62
+    label: Tangga 4 (59 -> 62)
+  - fromTile: 52
+    toTile: 89
+    label: Tangga 5 (52 -> 89)
+  snakes:
+  - fromTile: 97
+    toTile: 78
+    label: Ular 1 (97 -> 78)
+  - fromTile: 74
+    toTile: 49
+    label: Ular 2 (74 -> 49)
+  - fromTile: 71
+    toTile: 50
+    label: Ular 3 (71 -> 50)
+  - fromTile: 60
+    toTile: 23
+    label: Ular 4 (60 -> 23)
+  - fromTile: 46
+    toTile: 14
+    label: Ular 5 (46 -> 14)
+  quizTileMultiple: 10
+  quizBonusMinSteps: 1
+  quizBonusMaxSteps: 2
