@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3429879767664422456}
   - component: {fileID: 7245003713026079892}
   - component: {fileID: 2537813220751354844}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Dice_Ngawi
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.22, y: 0.22, z: 0.22}
+  m_LocalScale: {x: 0.26, y: 0.26, z: 0.26}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4846225118201868782}
@@ -172,7 +172,7 @@ GameObject:
   - component: {fileID: 8108527883093989313}
   - component: {fileID: 7473013538231188810}
   - component: {fileID: 7566241322438882907}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_6_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -262,7 +262,7 @@ GameObject:
   - component: {fileID: 4846225118201868782}
   - component: {fileID: 5178112369247837729}
   - component: {fileID: 1232382088508747574}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_1_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -352,7 +352,7 @@ GameObject:
   - component: {fileID: 5363239395196476704}
   - component: {fileID: 2265520845497260847}
   - component: {fileID: 1234482252489241608}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_2_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -442,7 +442,7 @@ GameObject:
   - component: {fileID: 3225823005771021106}
   - component: {fileID: 3118425135149675697}
   - component: {fileID: 7499135100469832639}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_5_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -532,7 +532,7 @@ GameObject:
   - component: {fileID: 3989920037660217702}
   - component: {fileID: 6830505149496933096}
   - component: {fileID: 4608495056828540719}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_3_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -622,7 +622,7 @@ GameObject:
   - component: {fileID: 5913600812622275129}
   - component: {fileID: 537589763116040203}
   - component: {fileID: 5297969502001350162}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_5_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -712,7 +712,7 @@ GameObject:
   - component: {fileID: 47086008978645392}
   - component: {fileID: 9028436054043441910}
   - component: {fileID: 2074130680460244085}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_4_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -802,7 +802,7 @@ GameObject:
   - component: {fileID: 1304046155154065767}
   - component: {fileID: 6310759871265093717}
   - component: {fileID: 1188650800005594051}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_5_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -892,7 +892,7 @@ GameObject:
   - component: {fileID: 1442752469028314620}
   - component: {fileID: 4885707439504782227}
   - component: {fileID: 7055864394990430580}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_3_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -982,7 +982,7 @@ GameObject:
   - component: {fileID: 5564968455247580253}
   - component: {fileID: 5974929509540700902}
   - component: {fileID: 7378259953240001376}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_6_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1072,7 +1072,7 @@ GameObject:
   - component: {fileID: 6114836249423632192}
   - component: {fileID: 5084278561260630066}
   - component: {fileID: 6476514778677040715}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_3_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1162,7 +1162,7 @@ GameObject:
   - component: {fileID: 4455791837994308615}
   - component: {fileID: 3744587390867552607}
   - component: {fileID: 7202228885405894934}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_5_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1252,7 +1252,7 @@ GameObject:
   - component: {fileID: 3923964879104831835}
   - component: {fileID: 8820386543987827187}
   - component: {fileID: 4839834881155076409}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_4_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1342,7 +1342,7 @@ GameObject:
   - component: {fileID: 7383151194533701788}
   - component: {fileID: 8972188208237093243}
   - component: {fileID: 6200639451027415215}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_6_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1432,7 +1432,7 @@ GameObject:
   - component: {fileID: 288253242280792382}
   - component: {fileID: 1077032871113053727}
   - component: {fileID: 1927029760452105363}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_6_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1522,7 +1522,7 @@ GameObject:
   - component: {fileID: 8778404821541508361}
   - component: {fileID: 8410782078747922436}
   - component: {fileID: 7389015278618782074}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_6_6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1612,7 +1612,7 @@ GameObject:
   - component: {fileID: 2348830999314796105}
   - component: {fileID: 6397492292090687220}
   - component: {fileID: 5109977777764200677}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_2_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1702,7 +1702,7 @@ GameObject:
   - component: {fileID: 1847376243585110191}
   - component: {fileID: 2263786771915488043}
   - component: {fileID: 3743621238138362583}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_5_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1792,7 +1792,7 @@ GameObject:
   - component: {fileID: 3890879137590003427}
   - component: {fileID: 5663360951113973005}
   - component: {fileID: 3579068418027528139}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_4_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1882,7 +1882,7 @@ GameObject:
   - component: {fileID: 2399039449646977449}
   - component: {fileID: 562782729019608112}
   - component: {fileID: 8146882827992255317}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_6_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1972,7 +1972,7 @@ GameObject:
   - component: {fileID: 5984689536802064641}
   - component: {fileID: 5422725462905132651}
   - component: {fileID: 6829603116952475777}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pip_4_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}

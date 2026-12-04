@@ -98,15 +98,17 @@ namespace ARNgawi.Editor
             // Kamera Sekunder URP
             GameObject camGo = new GameObject("DiceStageCamera");
             camGo.transform.SetParent(stageRoot.transform, false);
-            camGo.transform.localPosition = new Vector3(0f, 1.35f, -0.55f);
+            camGo.transform.localPosition = new Vector3(0f, 1.15f, -0.35f);
             camGo.transform.LookAt(stageRoot.transform.position + new Vector3(0f, 0.12f, 0f), Vector3.up);
 
             Camera cam = camGo.AddComponent<Camera>();
             cam.clearFlags = CameraClearFlags.SolidColor;
-            cam.backgroundColor = new Color(0f, 0f, 0f, 0f);
-            cam.fieldOfView = 38f;
+            cam.backgroundColor = new Color(0.08f, 0.11f, 0.18f, 1f);
+            cam.fieldOfView = 46f;
             cam.nearClipPlane = 0.1f;
             cam.farClipPlane = 10f;
+            cam.allowMSAA = false;
+            cam.allowHDR = false;
             cam.targetTexture = rt;
 
             int diceLayer = LayerMask.NameToLayer(DiceLayerName);
@@ -122,6 +124,8 @@ namespace ARNgawi.Editor
 
             UniversalAdditionalCameraData urpCam = camGo.AddComponent<UniversalAdditionalCameraData>();
             urpCam.renderType = CameraRenderType.Base;
+            urpCam.allowXRRendering = false;
+            urpCam.allowHDROutput = false;
 
             // Cahaya khusus stage dadu (agar tidak gelap di koordinat terpisah)
             GameObject lightGo = new GameObject("DiceStageLight");
@@ -159,7 +163,7 @@ namespace ARNgawi.Editor
             var rt = new RenderTexture(512, 512, 24, RenderTextureFormat.ARGB32)
             {
                 name = "DiceRenderTexture",
-                antiAliasing = 2,
+                antiAliasing = 1,
                 useMipMap = false,
                 autoGenerateMips = false
             };

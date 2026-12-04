@@ -58,7 +58,7 @@ namespace ARNgawi.Gameplay
         private bool moveToStagePositionOnAwake;
 
         [SerializeField]
-        private Vector3 enclosureSize = new Vector3(1.2f, 1.0f, 1.2f);
+        private Vector3 enclosureSize = new Vector3(0.74f, 0.75f, 0.74f);
 
         [Min(0.02f)]
         [SerializeField]
@@ -86,7 +86,7 @@ namespace ARNgawi.Gameplay
 
         [Min(0f)]
         [SerializeField]
-        private float maxLateralImpulse = 1.8f;
+        private float maxLateralImpulse = 1.2f;
 
         [Min(0.5f)]
         [SerializeField]
@@ -526,10 +526,32 @@ namespace ARNgawi.Gameplay
 
             if (diceCamera != null)
             {
+                if (targetRenderTexture == null && diceCamera.targetTexture == null)
+                {
+                    targetRenderTexture = new RenderTexture(512, 512, 24, RenderTextureFormat.ARGB32)
+                    {
+                        name = "Runtime_DiceRenderTexture",
+                        antiAliasing = 1,
+                        useMipMap = false,
+                        autoGenerateMips = false
+                    };
+                    targetRenderTexture.Create();
+                }
+
                 if (targetRenderTexture != null)
                 {
+                    if (!targetRenderTexture.IsCreated())
+                    {
+                        targetRenderTexture.Create();
+                    }
+
                     diceCamera.targetTexture = targetRenderTexture;
                 }
+
+                diceCamera.clearFlags = CameraClearFlags.SolidColor;
+                diceCamera.allowMSAA = false;
+                diceCamera.allowHDR = false;
+                diceCamera.depth = -1f;
 
                 if (diceCamera.TryGetComponent(out AudioListener listener))
                 {
@@ -539,6 +561,9 @@ namespace ARNgawi.Gameplay
                 if (diceCamera.TryGetComponent(out UniversalAdditionalCameraData urpCam))
                 {
                     urpCam.renderType = CameraRenderType.Base;
+                    // Wajib false di ARCore/Android agar kamera RenderTexture tidak masuk jalur XR rendering.
+                    urpCam.allowXRRendering = false;
+                    urpCam.allowHDROutput = false;
                 }
 
                 int layer = LayerMask.NameToLayer(diceLayerName);

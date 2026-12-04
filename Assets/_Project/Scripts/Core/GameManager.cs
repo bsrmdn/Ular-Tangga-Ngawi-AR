@@ -88,6 +88,10 @@ namespace ARNgawi.Core
         [SerializeField]
         private PlayerPawn pawnPrefab;
 
+        [Tooltip("Material URP fallback jika pawnPrefab tidak diisi (mencegah warna ungu/magenta di URP).")]
+        [SerializeField]
+        private Material defaultPawnMaterial;
+
         [Header("Pengaturan Permainan")]
         [Tooltip("Aktifkan di Fase 3 saat memakai 3D Dice Physics Stage; nonaktifkan di Fase 1 untuk dadu acak instan.")]
         [SerializeField]
@@ -722,6 +726,24 @@ namespace ARNgawi.Core
             float diameter = Mathf.Max(0.008f, minCell * 0.42f);
             go.transform.localScale = new Vector3(diameter, diameter * 0.85f, diameter);
             go.transform.SetParent(boardManager.BoardRoot, false);
+
+            if (go.TryGetComponent(out Renderer pawnRenderer))
+            {
+                if (defaultPawnMaterial != null)
+                {
+                    pawnRenderer.sharedMaterial = defaultPawnMaterial;
+                }
+                else
+                {
+                    Shader urpShader = Shader.Find("Universal Render Pipeline/Lit")
+                        ?? Shader.Find("Universal Render Pipeline/Simple Lit")
+                        ?? Shader.Find("Universal Render Pipeline/Unlit");
+                    if (urpShader != null)
+                    {
+                        pawnRenderer.material = new Material(urpShader);
+                    }
+                }
+            }
 
             return go.AddComponent<PlayerPawn>();
         }
