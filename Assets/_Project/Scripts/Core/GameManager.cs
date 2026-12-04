@@ -361,7 +361,7 @@ namespace ARNgawi.Core
             {
                 StopCoroutine(activeTurnRoutine);
             }
-
+            Debug.Log("SubmitDiceRoll: " + clampedDice);
             activeTurnRoutine = StartCoroutine(ExecuteTurnRoutine(CurrentPlayer, clampedDice));
         }
 
